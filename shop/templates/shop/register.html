@@ -1,0 +1,59 @@
+{% extends "shop/layouts/main.html" %} 
+{% block title %} 
+ShopRegister
+{% endblock title %} 
+
+{% block content %}
+<div class="container" style="margin-top: 70px; min-height: 600px">
+  <div class="row">
+    <div class="col-12">
+      <h4>Registration Page</h4>
+      {% include "shop/inc/message.html" %}
+    </div>
+  </div>
+  <section class="py-4 my-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-6">
+          <form method="post" action="">
+            {% csrf_token %}
+
+            <!-- Username -->
+            <label class="form-label">User Name</label>
+            <div class="mb-4">{{ form.username }}</div>
+            {% if form.errors.username %}
+              <label class="text-danger">{{ form.errors.username }}</label>
+            {% endif %}
+
+            <!-- Email -->
+            <label class="form-label">Email Address</label>
+            <div class="mb-4">{{ form.email }}</div>
+            {% if form.errors.email %}
+              <label class="text-danger">{{ form.errors.email }}</label>
+            {% endif %} 
+                       
+            <!-- Password -->
+            <label class="form-label">Password</label>
+            <div class="mb-4">{{ form.password1 }}</div>
+            {% if form.errors.password1 %}
+              <label class="text-danger">{{ form.errors.password1 }}</label>
+            {% endif %}
+
+            <!-- Confirm Password -->
+            <label class="form-label">Confirm Password</label>
+            <div class="mb-4">{{ form.password2 }}</div>
+            {% if form.errors.password2 %}
+              <label class="text-danger">{{ form.errors.password2 }}</label> 
+            {% endif %}
+
+            <!-- Submit -->
+            <button type="submit" class="btn btn-primary">Register</button>
+          </form>
+
+          <p class="my-2">Already User? <a href="{% url 'login' %}">Login Now</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+{% endblock content %}

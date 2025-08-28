@@ -1,0 +1,75 @@
+# installing
+
+# 1. pip install pipenv
+# 2. pipenv shell
+# 3. pip install django
+# 4. django-admin startproject ecommerce .
+# 5. pip install mysqlclient
+
+# ====================================================
+# database connecting
+
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.mysql',
+#         'NAME': 'ecommerce',
+#         'USER': 'root',
+#         'PASSWORD':'Tamil@08',
+#         'HOST':'localhost',
+#         'PORT': '3306'
+#      }
+# }
+
+# ===================================================
+
+# python manage.py startapp shop
+
+# ====================================================
+
+# Application definition
+# INSTALLED_APPS = [
+#     'django.contrib.admin',
+#     'django.contrib.auth',
+#     'django.contrib.contenttypes',
+#     'django.contrib.sessions',
+#     'django.contrib.messages',
+#     'django.contrib.staticfiles',
+#     'shop'
+# ]
+# =====================================================================================
+# CASCADE
+  
+# In Django, CASCADE is an option used with on_delete in relationships like ForeignKey.
+# It means — if the parent object is deleted, all related child objects will also be deleted automatically.
+
+# Example:
+# If an Author is deleted, all Book records linked to that author will also be deleted.
+
+
+# ========================================================================================
+
+# pip install pillow ----- this for "imagefield" we have to use thats why this one install
+
+#============================================================================================ 
+
+
+# python manage.py createsuperuser --- this one create for the "admin in django"
+
+
+# =========================================================================================
+
+# pip install django-jazzmin --- admin "theme" changing package
+
+# ================================================================================================
+
+# CSRF (Cross-Site Request Forgery) என்பது ஒரு security attack.
+# அதுல attacker, user login session-ஐ பயன்படுத்தி, அவருக்குத் தெரியாம unwanted request அனுப்புவான்.
+# இதைத் தடுக்க Django ஒவ்வொரு POST form-க்கும் csrf_token என்ற unique token generate பண்ணும்.
+# அந்த token form-ல இருக்காவிட்டா, Django அந்த request-ஐ reject பண்ணும்.
+# Simple-ஆ சொன்னா, csrf_token சரியான request நம்ம site-லிருந்து தான் வந்துச்சு என்பதை உறுதி செய்யும்.
+
+# ======================================================================================================
+
+; ctrl + u   ---- source code checking
+
+; ===================================================================================================
